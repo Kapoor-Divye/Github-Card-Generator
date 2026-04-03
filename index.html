@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+    <header>
+        <h1>Github Card Generator</h1>
+        <p>Design a beautiful looking card for your Github profile</p>
+    </header>
+
+    <main>
+        <div id="input-el">
+            <label for="username">Enter Github Username: </label>
+            <input type="text" id="username" placeholder="Your username here">
+            <button id="submit-btn">Generate Card</button>
+        </div>
+
+        <div id="card-el"></div>
+        <button id="download-btn">Download Card</button>
+    </main>
+
+    <script src="index.js"></script>
+</html>

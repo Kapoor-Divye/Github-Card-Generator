@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    text-align: center;
+    margin-top: 40px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    background: linear-gradient(90deg, #38bdf8, #818cf8);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+header p {
+    color: #94a3b8;
+    margin-top: 10px;
+}
+
+main {
+    margin-top: 40px;
+    width: 100%;
+    max-width: 500px;
+}
+
+#input-el {
+    background: #ffffff0d;
+    padding: 20px;
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #1e293b;
+    color: #ffffff;
+    font-size: 1rem;
+}
+
+button {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+#submit-btn {
+    background: linear-gradient(90deg, #38bdf8, #6366f1);
+    color: #ffffff;
+}
+
+#submit-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px #6366f166;
+}
+
+#card-el {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 20px;
+    background: #ffffff12;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 40px #00000066;
+    text-align: center;
+    display: none;
+}
+
+#card-el img {
+    width: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    border: 3px solid #38bdf8;
+}
+
+#card-el h2 {
+    margin-bottom: 5px;
+}
+
+#card-el p {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+#card-el a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.stats {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.stats div {
+    text-align: center;
+}
+
+.stats span {
+    display: block;
+    font-weight: bold;
+}
+
+#download-btn {
+    margin-top: 20px;
+    width: 100%;
+    background: #22c55e;
+    color: #ffffff;
+}
+
+#download-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px #22c55e66;
+}
