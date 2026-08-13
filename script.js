@@ -1,13 +1,26 @@
+require("dotenv").config()
+const token = process.env.GITHUB_PERSONAL_ACCESS_TOKEN
+
 const submitBtn = document.getElementById("submit-btn")
 const downloadBtn = document.getElementById("download-btn")
 const cardEl = document.getElementById("card-el")
 const img = document.querySelector("#card-el img")
 
 submitBtn.addEventListener("click", () => {
+    const customHeaders = {
+        Accept: "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    if(token) {
+        customHeaders['Authorization'] = `Bearer ${token}`
+    }
     const username = document.getElementById("username").value
     const requestUrl = `https://api.github.com/users/${username}`
     
-    const apiFetch = fetch(requestUrl)
+    const apiFetch = fetch(requestUrl, {
+        method: "GET",
+        headers: customHeaders
+    })
     async function getData() {
         const response = await apiFetch
         const data = await response.json()
